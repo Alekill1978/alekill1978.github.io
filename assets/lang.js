@@ -19,7 +19,7 @@
     'Privacidade / Privacy': { en: 'Privacy', es: 'Privacidad' },
     '← Voltar ao STRYPE': { en: '← Back to STRYPE', es: '← Volver a STRYPE' },
     '← Voltar a Alma e Floquinho': { en: '← Back to Alma e Floquinho', es: '← Volver a Alma y Floquinho' },
-    '← Voltar a Planeta Zero Dawn': { en: '← Back to Planeta Zero Dawn', es: '← Volver a Planeta Zero Dawn' },
+    '← Voltar a Colônia Zero Down': { en: '← Back to Colônia Zero Down', es: '← Volver a Colônia Zero Down' },
     '← Voltar ao Hora Zero': { en: '← Back to Hora Zero', es: '← Volver a Hora Zero' }
   };
 
