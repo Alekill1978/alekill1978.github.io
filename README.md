@@ -3,7 +3,7 @@
 Este repositório contém os sites estáticos gratuitos (com HTTPS automático pelo GitHub Pages) para os 4 jogos, prontos para preencher os campos de **Site Oficial**, **URL de Suporte** e **Política de Privacidade** na **Steamworks** e na **Google Play Console**.
 
 ## Antes de publicar
-1. Substitua `powerapssnorth@gmail.com` pelo seu e-mail real em todos os arquivos `.html`.
+1. Substitua `powerappsnorth@gmail.com` pelo seu e-mail real em todos os arquivos `.html`.
 2. Crie um repositório **público** no GitHub com o nome exato **`alekill1978.github.io`**.
 3. Envie esta pasta para a branch `main` desse repositório:
    ```powershell
