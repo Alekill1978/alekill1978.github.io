@@ -76,3 +76,42 @@ footer {
 }
 .muted { color: var(--muted); font-size: .92rem; }
 code { background: var(--surface-2); padding: 2px 6px; border-radius: 5px; font-size: .9em; }
+
+/* Destaque da tela inicial, galeria de gameplay, vídeo de chefe e seção de história/venda */
+.hero-banner {
+  margin: 0 0 22px; border-radius: 14px; overflow: hidden;
+  border: 1px solid var(--border); box-shadow: 0 18px 46px rgba(0, 0, 0, .55);
+  background: #04070e;
+}
+.hero-banner img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-thumb {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px;
+  border: 1px solid var(--border); margin-bottom: 12px; display: block;
+}
+.gallery {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px; margin: 16px 0 24px;
+}
+.gallery figure {
+  margin: 0; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden; transition: transform .2s, border-color .2s;
+}
+.gallery figure:hover { transform: translateY(-2px); border-color: var(--accent); }
+.gallery img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.gallery figcaption { padding: 8px 12px; font-size: .86rem; color: var(--muted); }
+.video-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  overflow: hidden; margin: 14px 0 24px; box-shadow: 0 14px 36px rgba(0, 0, 0, .45);
+}
+.video-box video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.video-cap { padding: 10px 14px; font-size: .9rem; color: var(--muted); border-top: 1px solid var(--border); }
+.story-box {
+  background: linear-gradient(135deg, rgba(56, 232, 255, .07), var(--surface));
+  border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  border-radius: 12px; padding: 18px 20px; margin: 16px 0;
+}
+.cta-banner {
+  background: linear-gradient(135deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--accent); border-radius: 14px; padding: 22px 20px; margin: 24px 0;
+}
+.cta-banner h3 { margin: 0 0 8px; color: var(--accent); font-size: 1.18rem; }
